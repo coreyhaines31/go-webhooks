@@ -1,0 +1,6 @@
+/build/
+/relay-data/
+/go-webhooks
+/webhook-sink
+*.test
+*.out
